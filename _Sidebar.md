@@ -1,4 +1,18 @@
-* [Home Page](https://github.com/CP-Bryanjford/recipe-book/wiki)
+***
+
+ <details>
+  <summary>Home</summary>
+  <p>
+
+* [Notes](https://github.com/CP-Bryanjford/recipe-book/notes)
+
+</p></details>
+
+***
+
+
+
+**Notes**
 * [Notes](https://github.com/CP-Bryanjford/recipe-book/notes)
 
 **Pasta**
