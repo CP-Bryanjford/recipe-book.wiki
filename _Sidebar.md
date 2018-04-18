@@ -1,9 +1,11 @@
-***
+
  <details><summary>Home</summary><p>
 
 * [Notes](https://github.com/CP-Bryanjford/recipe-book/notes)
 
 </p></details>
+
+
 
  <details><summary>Pasta</summary><p>
 
@@ -11,12 +13,16 @@
 
 </p></details>
 
+
+
  <details><summary>Pasta</summary><p>
 
 * [Pizza Dough](https://github.com/CP-Bryanjford/recipe-book/pizza-dough)
 
 </p></details>
-***
+
+
+
  <details><summary>Pasta</summary><p>
 
 **Bread**
