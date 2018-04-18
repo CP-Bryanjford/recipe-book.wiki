@@ -7,17 +7,15 @@
 
 
 
- <details><summary>Pasta</summary><p>
+ <details><summary>Entrees</summary><p>
 
 * [Chicken French](https://github.com/CP-Bryanjford/recipe-book/chicken-french)
 
 </p></details>
 
+ <details><summary>Sides</summary><p>
 
-
- <details><summary>Pizza</summary><p>
-
-* [Pizza Dough](https://github.com/CP-Bryanjford/recipe-book/pizza-dough)
+* [Parmesean Roasted Butternut Squash](https://github.com/CP-Bryanjford/recipe-book/chicken-french)
 
 </p></details>
 
@@ -28,6 +26,7 @@
 **Bread**
 * [Brioche](https://github.com/CP-Bryanjford/recipe-book/brioche)
 * [Baguettes](https://github.com/CP-Bryanjford/recipe-book/baguettes)
+* [Pizza Dough](https://github.com/CP-Bryanjford/recipe-book/pizza-dough)
 
 </p></details>
 
