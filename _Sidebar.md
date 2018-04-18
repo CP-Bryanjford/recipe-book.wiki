@@ -15,7 +15,7 @@
 
 
 
- <details><summary>Pasta</summary><p>
+ <details><summary>Pizza</summary><p>
 
 * [Pizza Dough](https://github.com/CP-Bryanjford/recipe-book/pizza-dough)
 
@@ -23,7 +23,7 @@
 
 
 
- <details><summary>Pasta</summary><p>
+ <details><summary>Bread</summary><p>
 
 **Bread**
 * [Brioche](https://github.com/CP-Bryanjford/recipe-book/brioche)
